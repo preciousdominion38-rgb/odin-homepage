@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>DreamTech | Modern Landing Page</title>
+        <link rel="stylesheet" href="style.css" />
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="sylesheet">
+    </head>
+    <body>
+        <!-- HEADER -->
+         <header class="header">
+            <div class="container nav">
+                <h1 class="logo">Dream<span>Tech</span></h1>
+                <nav>
+                    <ul class="nav-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Projects</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </nav>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+                    🌙
+                </button>
+            </div>
+         </header>
+
+         <!-- HERO -->
+          <section class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <h2>Building the Web of Tomorrow</h2>
+                    <p>
+                        We design and develop modern, responsive, and powerful websites that make your brand shine online.
+                    </p>
+                    <a href="#" class="btn">Get Started</a>
+                </div>
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800" alt="Team working" class="hero-img">
+            </div>
+          </section>
+
+          <!-- Information Section -->
+           <section class="info">
+            <h2 class="section-title">Our Expertise</h2>
+            <div class="container info-grid">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1581092334442-1e7a1e1f3f9b?w=400" alt="Web Design">
+                    <p>Beautiful & responsive web design tailored for all devices.</p>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1504691342899-9c07800b7f23?w=400" alt="Development">
+                    <p>Full-stack development with clean, efficient, and reusable code.</p>
+
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=400" alt="Performance">
+                    <p>Optimized for lightning speed and smooth user experience.</p>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=400" alt="Support">
+                    <p>Reliable maintenance and long-term support for every client.</p>
+                </div>
+            </div>
+           </section>
+
+           <!-- QUOTE -->
+            <section class="quote">
+                <div class="container">
+                    <p class="quote-text">
+                        "Design is not just what it looks like and feels like. Design is how it works."
+                    </p>
+                    <p class="quote-author">- Steve Jobs</p>
+                </div>
+            </section>
+
+            <!-- Call to Action -->
+             <section class="cta">
+                <div class="container cta-box">
+                    <div class="cta-text">
+                        <h3>Ready to bring your vision to life?</h3>
+                        <p>Join hands with DreamTech and start building your dream project today!</p>
+                    </div>
+                    <a href="#" class="btn btn-light">Contact Us</a>
+                </div>
+             </section>
+
+             <!-- FOOTER -->
+              <footer class="footer">
+                <p>© 2025 DreamTech. Built with ❤ for The Odin Project.</p>
+              </footer>
+
+              <!-- JavaScript for Theme Toggle -->
+               <script>
+                const toggleBtn = document.getElementById('theme-toggle');
+                toggleBtn.addEventListener('click', () => {
+
+                    document.body.classList.toggle('dark');
+                    toggleBtn.textContent = document.body.classList.contains('dark') ? '☀' : '🌙';
+                });
+                </script>
+    </body>
+</html>
